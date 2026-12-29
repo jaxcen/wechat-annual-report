@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "run_id": "demo-2026-04",
+  "year": 2026,
+  "as_of": "2026-04-08",
+  "timezone": "Asia/Shanghai",
+  "driver": "manual",
+  "modules": [
+    {"id": "calendar", "subject_id": "assistant", "start": "2026-04-01", "end": "2026-04-07"},
+    {"id": "items", "subject_id": "assistant", "category": "link", "start": "2026-04-01", "end": "2026-04-07"},
+    {"id": "sessions", "time_filter": "all", "type": "all", "source": "all", "sort": "size_desc", "limit": 10}
+  ],
+  "allow": {
+    "names": false,
+    "avatars": false,
+    "chat_text": false,
+    "approved_chats": [],
+    "payment_summary": false,
+    "payment_items": false,
+    "save_full_screens": false
+  },
+  "resume": true,
+  "max_no_progress": 2
+}

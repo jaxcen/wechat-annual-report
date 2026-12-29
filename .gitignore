@@ -1,0 +1,38 @@
+# Personal / private WeChat data — NEVER commit!
+/private/
+/runs/
+/raw/
+/exports/
+/outputs/
+/work/
+/screenshots/
+/gh-pages-deploy/
+01_全部结构化数据.json
+02_CSV明细/
+03_会话头像/
+04_原始记录/
+05_头像截取底稿/
+00_微信基础数据.xlsx
+文件清单_SHA256.csv
+
+# Secrets & build artifacts
+.env
+.env.*
+!.env.example
+*.enc
+*.log
+*.zip
+*.xlsx
+*.mp4
+*.MP4
+*.wav
+*.ttf
+*.otf
+
+# System & tool caches
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
